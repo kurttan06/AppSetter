@@ -1,0 +1,10 @@
+{
+  "description": "Manage appointments, customers, and staff in one place with scheduling, calendar views, notifications, and reports for administrators and appointment setters.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
